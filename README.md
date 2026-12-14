@@ -1,41 +1,34 @@
-  Marvel Rivals Meta Analytics Dashboard:
+ Marvel Rivals Meta Analytics Dashboard:
 
-
-An end-to-end data analytics platform analyzing competitive telemetry, pick rates, win rates, and ban rates across Marvel Rivals roles and rank tiers.
-
+    •	An end-to-end data analytics platform analyzing competitive telemetry, pick rates, win rates, and ban rates across Marvel Rivals roles and rank tiers.
 
   Key Features:
 
-
-Hero Meta: Compares current performance metrics across Vanguards, Duelists, and Strategists.
-
-
-Win Rate vs. Pick Rate: Evaluates hero viability against pick frequency to identify high-performing heroes versus over-picked staples.
+    •	Hero Meta: Compares current performance metrics across Vanguards, Duelists, and Strategists.
 
 
-Ban Priority: Tracks high-ban targets to isolate heroes defining the current competitive meta.
+    •	Win Rate vs. Pick Rate: Evaluates hero viability against pick frequency to identify high-performing heroes versus over-picked staples.
+
+
+    •	Ban Priority: Tracks high-ban targets to isolate heroes defining the current competitive meta.
 
 
   Tech Stack:
-
   
-Python, SQLite3, Streamlit, Plotly Express, and Pandas
-
-
+    •	Python, SQLite3, Streamlit, Plotly Express, and Pandas
 
   What I Learned:
-
   
-To implement SQL queries to isolate meta trends and performance tiers across roles. 
+    •	To implement SQL queries to isolate meta trends and performance tiers across roles. 
 
 
-How to translate raw telemetry data into filterable visual distributions.
+    •	How to translate raw telemetry data into filterable visual distributions.
 
 
-To recognize when an idea cannot physically work and how to pivot to another, potentially better idea. 
+    •	To recognize when an idea cannot physically work and how to pivot to another, potentially better idea. 
 
 
-How to manage virtual environments and dependency workflows.
+    •	How to manage virtual environments and dependency workflows.
 
 
 
